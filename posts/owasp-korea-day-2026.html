@@ -7,6 +7,45 @@
     <title>미션 #33 - OWASP Korea Day 2026</title>
 
     <style>
+        .photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.photo-gallery figure {
+    margin: 0;
+    padding: 10px;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+}
+
+.photo-gallery img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.photo-gallery figcaption {
+    color: #8b949e;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-gallery img {
+        height: auto;
+    }
+}
         :root {
             --bg-primary: #0d1117;
             --bg-card: #161b22;
@@ -450,7 +489,35 @@
                 모이기 시작했고, 어느새 10명 정도가 모였던
                 것 같다.
             </p>
+<!-- ==================== 행사장 도착 사진 ==================== -->
 
+<div class="photo-gallery">
+
+    <figure>
+        <img src="owasp-gangnam.png"
+             alt="강남역 도착 사진">
+        <figcaption>
+            오전 8시 45분, 강남역 도착
+        </figcaption>
+    </figure>
+
+    <figure>
+        <img src="owasp-building.png"
+             alt="스페이스쉐어 삼성역센터">
+        <figcaption>
+            OWASP Korea Day 2026 행사장 도착
+        </figcaption>
+    </figure>
+
+    <figure>
+        <img src="owasp-banner.png"
+             alt="OWASP Korea Day 2026 안내 배너">
+        <figcaption>
+            OWASP Korea Day 2026 행사 안내 배너
+        </figcaption>
+    </figure>
+
+</div>
         </div>
 
     </section>
