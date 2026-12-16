@@ -11,7 +11,7 @@
             --input-bg: #F0ECE2;
         }
 
-        body.dark-mode, body.light-mode {
+        body.dark-mode {
             --bg-primary: #222820;
             --bg-secondary: #2D352B;
             --bg-card: rgba(45, 53, 43, 0.85);
