@@ -7,37 +7,37 @@
 <title>출처 정보 기반 침입 탐지 논문 트렌드 분석 | DFIR &amp; Cyber Security Archive</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#F6F3EA;--surface:#FFFCF6;--panel:#FFFCF6;--line:#D8D1C2;--txt:#34382F;--muted:#34382F;--cyan:#52664B;--blue:#52664B}
+:root{--bg:var(--theme-bg);--surface:var(--theme-surface);--panel:var(--theme-surface);--line:var(--theme-border);--txt:var(--theme-text);--muted:var(--theme-text);--cyan:var(--theme-accent);--blue:var(--theme-accent)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--txt);font:15.5px/1.85 "Noto Sans KR",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}
 .wrap{max-width:1050px;margin:0 auto;padding:30px 22px 80px}
 .back{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:9px;color:var(--txt);font-size:13px;background:var(--surface)}
-.hero{margin:24px 0;padding:36px 40px;border:1px solid #D8D1C2;border-radius:16px;background:linear-gradient(125deg,#FFFCF6,#FFFCF6)}
-.tag{display:inline-block;padding:4px 11px;border:1px solid #D8D1C2;border-radius:20px;color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.5px}
+.hero{margin:24px 0;padding:36px 40px;border:1px solid var(--theme-border);border-radius:16px;background:linear-gradient(125deg,var(--theme-surface),var(--theme-surface))}
+.tag{display:inline-block;padding:4px 11px;border:1px solid var(--theme-border);border-radius:20px;color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.5px}
 .hero h1{font-size:clamp(25px,3.5vw,34px);line-height:1.45;letter-spacing:-.7px;margin:16px 0 12px}
-.hero p{color:#52664B;margin:0;font-size:13px}.hero .meta{color:var(--muted);margin-top:14px;font-size:12px}
+.hero p{color:var(--theme-accent);margin:0;font-size:13px}.hero .meta{color:var(--muted);margin-top:14px;font-size:12px}
 .toc{padding:23px 28px;background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:25px}
 .toc strong{display:block;color:var(--cyan);font-size:14px;letter-spacing:.4px}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:15px}
-.links a{display:block;padding:9px 12px;border-radius:8px;background:#FFFCF6;border:1px solid #D8D1C2;color:#52664B;font-size:12.5px}
+.links a{display:block;padding:9px 12px;border-radius:8px;background:var(--theme-surface);border:1px solid var(--theme-border);color:var(--theme-accent);font-size:12.5px}
 .links a:hover{background:var(--panel);border-color:var(--blue);text-decoration:none}
 .paper{max-width:970px;margin:auto;background:transparent;border:0;padding:0}
 .chapter{background:var(--surface);border:1px solid var(--line);border-radius:15px;margin:0 0 23px;padding:36px 45px 42px}
 .chapter>h1{font-size:24px;line-height:1.5;letter-spacing:-.5px;margin:0 0 28px;padding:0 0 18px;border-bottom:1px solid var(--line);position:relative}
 .chapter>h1:after{content:"";position:absolute;bottom:-1px;left:0;width:65px;height:3px;background:var(--blue);border-radius:2px}
-.paper h2{font-size:19px;line-height:1.5;color:var(--blue);margin:38px 0 14px;padding:0 0 9px;border-bottom:1px solid #D8D1C2}
+.paper h2{font-size:19px;line-height:1.5;color:var(--blue);margin:38px 0 14px;padding:0 0 9px;border-bottom:1px solid var(--theme-border)}
 .paper h3{font-size:16.5px;line-height:1.6;color:var(--cyan);margin:28px 0 12px;font-weight:700}
-.paper h4{font-size:15px;line-height:1.6;color:#34382F;margin:22px 0 8px;font-weight:700}
+.paper h4{font-size:15px;line-height:1.6;color:var(--theme-text);margin:22px 0 8px;font-weight:700}
 .paper p{max-width:75ch;margin:10px 0 15px;line-height:1.9;color:var(--txt)}
 .paper ul,.paper ol{padding-left:24px;margin:14px 0 22px}.paper li{margin:9px 0;line-height:1.85;padding-left:2px}.paper li::marker{color:var(--cyan)}
-.paper strong{font-weight:700;color:#34382F}
-.paper blockquote{margin:22px 0 26px;padding:13px 20px;border-left:3px solid var(--cyan);background:#FFFCF6;border-radius:0 9px 9px 0}
+.paper strong{font-weight:700;color:var(--theme-text)}
+.paper blockquote{margin:22px 0 26px;padding:13px 20px;border-left:3px solid var(--cyan);background:var(--theme-surface);border-radius:0 9px 9px 0}
 .paper blockquote p{margin:4px 0;line-height:1.8}
 .paper .table-scroll{overflow-x:auto;margin:20px 0 28px;border:1px solid var(--line);border-radius:10px}
 .paper table{border-collapse:collapse;width:100%;min-width:540px;font-size:13px;line-height:1.65}
 .paper th,.paper td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-.paper th{background:#EAEDE2;color:#34382F;font-weight:700}.paper tr:last-child td{border-bottom:0}.paper tbody tr:nth-child(even){background:#FFFCF6}
+.paper th{background:var(--theme-soft);color:var(--theme-text);font-weight:700}.paper tr:last-child td{border-bottom:0}.paper tbody tr:nth-child(even){background:var(--theme-surface)}
 .paper a{text-decoration:underline;text-underline-offset:3px}.paper code{font-family:monospace}
 .paper .paper-label{color:var(--muted);font-size:12px;letter-spacing:.6px;font-weight:700;margin:25px 0 5px}
 .footer{text-align:center;color:var(--muted);padding:28px 0;font-size:12px}.footer p{margin:4px}
@@ -46,6 +46,8 @@ a{color:var(--blue);text-decoration:none;overflow-wrap:anywhere}a:hover{text-dec
 @media(max-width:700px){.wrap{padding:15px 11px 45px}.hero{padding:28px 22px}.toc{padding:19px}.links{grid-template-columns:1fr}.chapter{padding:26px 20px 30px}.chapter>h1{font-size:21px}.paper h2{font-size:18px}.paper h3{font-size:16px}.paper p,.paper li{font-size:14.5px}.top-btn{right:12px;bottom:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="../theme.css">
+<script src="../theme.js"></script>
 </head>
 <body>
 <div class="progress" id="readingProgress"></div>

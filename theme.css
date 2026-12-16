@@ -1,0 +1,39 @@
+/* Edit the two palettes here. */
+:root {
+  --theme-bg: #D9D3C7;
+  --theme-bg-rgb: 217, 211, 199;
+  --theme-surface: #E8E2D8;
+  --theme-surface-rgb: 232, 226, 216;
+  --theme-soft: #E2DCD1;
+  --theme-soft-rgb: 226, 220, 209;
+  --theme-border: #BFB5A5;
+  --theme-border-rgb: 191, 181, 165;
+  --theme-text: #39342E;
+  --theme-text-rgb: 57, 52, 46;
+  --theme-muted: #62594F;
+  --theme-muted-rgb: 98, 89, 79;
+  --theme-accent: #594B3D;
+  --theme-accent-rgb: 89, 75, 61;
+  --theme-point: #873D49;
+  --theme-point-rgb: 135, 61, 73;
+  --theme-green: #627254;
+}
+html[data-theme="dark"] {
+  --theme-bg: #292826;
+  --theme-bg-rgb: 41, 40, 38;
+  --theme-surface: #383632;
+  --theme-surface-rgb: 56, 54, 50;
+  --theme-soft: #302E2B;
+  --theme-soft-rgb: 48, 46, 43;
+  --theme-border: #514B43;
+  --theme-border-rgb: 81, 75, 67;
+  --theme-text: #E5E0D6;
+  --theme-text-rgb: 229, 224, 214;
+  --theme-muted: #B9B0A3;
+  --theme-muted-rgb: 185, 176, 163;
+  --theme-accent: #C9B99A;
+  --theme-accent-rgb: 201, 185, 154;
+  --theme-point: #C58C8C;
+  --theme-point-rgb: 197, 140, 140;
+  --theme-green: #A9B398;
+}

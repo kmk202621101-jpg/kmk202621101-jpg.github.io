@@ -7,51 +7,53 @@
 
     <style>
         body {
-            background-color: #292826;
-            color: #E5E0D6;
+            background-color: var(--theme-bg);
+            color: var(--theme-text);
             font-family: Arial, sans-serif;
             padding: 40px 20px;
         }
 
         h1 {
-            color: #C9B99A;
+            color: var(--theme-accent);
         }
 
         .card {
             display: block;
-            background-color: #383632;
-            border: 1px solid #514B43;
+            background-color: var(--theme-surface);
+            border: 1px solid var(--theme-border);
             border-radius: 12px;
             padding: 20px;
             margin: 15px 0;
-            color: #E5E0D6;
+            color: var(--theme-text);
             text-decoration: none;
         }
 
         .card:hover {
-            border-color: #C58C8C;
+            border-color: var(--theme-point);
         }
 
         /* 뒤로가기 버튼 */
         .back-button {
             display: inline-block;
-            background-color: #383632;
-            border: 1px solid #514B43;
+            background-color: var(--theme-surface);
+            border: 1px solid var(--theme-border);
             border-radius: 10px;
             padding: 10px 16px;
             margin-bottom: 25px;
-            color: #E5E0D6;
+            color: var(--theme-text);
             font-size: 13px;
             text-decoration: none;
             transition: 0.2s;
         }
 
         .back-button:hover {
-            background-color: #45413B;
-            border-color: #C9B99A;
-            color: #C9B99A;
+            background-color: var(--theme-soft);
+            border-color: var(--theme-accent);
+            color: var(--theme-accent);
         }
     </style>
+<link rel="stylesheet" href="../../theme.css">
+<script src="../../theme.js"></script>
 </head>
 
 <body>

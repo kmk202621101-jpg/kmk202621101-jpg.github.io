@@ -17,8 +17,8 @@
 .photo-gallery figure {
     margin: 0;
     padding: 10px;
-    background: #F6F3EA;
-    border: 1px solid #D8D1C2;
+    background: var(--theme-bg);
+    border: 1px solid var(--theme-border);
     border-radius: 12px;
 }
 
@@ -31,7 +31,7 @@
 }
 
 .photo-gallery figcaption {
-    color: #34382F;
+    color: var(--theme-text);
     font-size: 13px;
     text-align: center;
     margin-top: 12px;
@@ -47,12 +47,12 @@
     }
 }
         :root {
-            --bg-primary: #F6F3EA;
-            --bg-card: #FFFCF6;
-            --border-color: #D8D1C2;
-            --accent-blue: #52664B;
-            --text-primary: #34382F;
-            --text-secondary: #34382F;
+            --bg-primary: var(--theme-bg);
+            --bg-card: var(--theme-surface);
+            --border-color: var(--theme-border);
+            --accent-blue: var(--theme-accent);
+            --text-primary: var(--theme-text);
+            --text-secondary: var(--theme-text);
         }
 
         * {
@@ -114,8 +114,8 @@
         .header {
             background: linear-gradient(
                 135deg,
-                #FFFCF6,
-                #FFFCF6
+                var(--theme-surface),
+                var(--theme-surface)
             );
             border: 1px solid var(--border-color);
             border-radius: 16px;
@@ -156,9 +156,9 @@
         }
 
         .tag {
-            background: #FFFCF6;
-            color: #52664B;
-            border: 1px solid #D8D1C2;
+            background: var(--theme-surface);
+            color: var(--theme-accent);
+            border: 1px solid var(--theme-border);
             padding: 4px 12px;
             border-radius: 20px;
             font-size: 12px;
@@ -250,7 +250,7 @@
         }
 
         strong {
-            color: #52664B;
+            color: var(--theme-accent);
         }
 
         a {
@@ -320,6 +320,8 @@
             }
         }
     </style>
+<link rel="stylesheet" href="../theme.css">
+<script src="../theme.js"></script>
 </head>
 
 <body id="top">
@@ -545,10 +547,10 @@
                  style="width: 100%;
                         max-width: 500px;
                         height: auto;
-                        border: 1px solid #D8D1C2;
+                        border: 1px solid var(--theme-border);
                         border-radius: 12px;">
 
-            <figcaption style="color: #34382F;
+            <figcaption style="color: var(--theme-text);
                                font-size: 13px;
                                margin-top: 10px;">
                 Enterprise AI Agent Security 101 세션
@@ -600,10 +602,10 @@
                  style="width: 100%;
                         max-width: 500px;
                         height: auto;
-                        border: 1px solid #D8D1C2;
+                        border: 1px solid var(--theme-border);
                         border-radius: 12px;">
 
-            <figcaption style="color: #34382F;
+            <figcaption style="color: var(--theme-text);
                                font-size: 13px;
                                margin-top: 10px;">
                 Team N1TRO 커뮤니티 세션 - 소프트 스킬의 중요성
@@ -707,10 +709,10 @@
                      alt="취약점 후보마다 확인하는 세 가지 조건"
                      style="width: 100%;
                             height: auto;
-                            border: 1px solid #D8D1C2;
+                            border: 1px solid var(--theme-border);
                             border-radius: 12px;">
 
-                <figcaption style="color: #34382F;
+                <figcaption style="color: var(--theme-text);
                                    font-size: 13px;
                                    margin-top: 10px;">
                     취약점 후보마다 확인하는 세 가지 조건
@@ -725,10 +727,10 @@
                      alt="LLM의 습관과 한계"
                      style="width: 100%;
                             height: auto;
-                            border: 1px solid #D8D1C2;
+                            border: 1px solid var(--theme-border);
                             border-radius: 12px;">
 
-                <figcaption style="color: #34382F;
+                <figcaption style="color: var(--theme-text);
                                    font-size: 13px;
                                    margin-top: 10px;">
                     LLM의 습관과 취약점 탐색 과정에서의 한계
@@ -790,10 +792,10 @@
                      style="width: 100%;
                             height: 350px;
                             object-fit: contain;
-                            border: 1px solid #D8D1C2;
+                            border: 1px solid var(--theme-border);
                             border-radius: 12px;">
 
-                <figcaption style="color: #34382F;
+                <figcaption style="color: var(--theme-text);
                                    font-size: 13px;
                                    margin-top: 10px;">
                     커뮤니티 부스에서 미션 및 게임에 참여하는 모습
@@ -808,10 +810,10 @@
                      style="width: 100%;
                             height: 350px;
                             object-fit: contain;
-                            border: 1px solid #D8D1C2;
+                            border: 1px solid var(--theme-border);
                             border-radius: 12px;">
 
-                <figcaption style="color: #34382F;
+                <figcaption style="color: var(--theme-text);
                                    font-size: 13px;
                                    margin-top: 10px;">
                     보안탐구 이벤트에서 풀었던 시험지
@@ -868,10 +870,10 @@
                  style="width: 100%;
                         max-width: 650px;
                         height: auto;
-                        border: 1px solid #D8D1C2;
+                        border: 1px solid var(--theme-border);
                         border-radius: 12px;">
 
-            <figcaption style="color: #34382F;
+            <figcaption style="color: var(--theme-text);
                                font-size: 13px;
                                margin-top: 10px;">
                 OWASP Korea Day 2026 Hackyboiz Session 안내 포스터

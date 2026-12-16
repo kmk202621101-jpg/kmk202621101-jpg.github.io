@@ -7,14 +7,14 @@
 
     <style>
         :root {
-            --bg-primary: #F6F3EA;
-            --bg-card: #FFFCF6;
-            --border-color: #D8D1C2;
-            --accent-blue: #52664B;
-            --accent-purple: #52664B;
-            --accent-green: #52664B;
-            --text-primary: #34382F;
-            --text-secondary: #34382F;
+            --bg-primary: var(--theme-bg);
+            --bg-card: var(--theme-surface);
+            --border-color: var(--theme-border);
+            --accent-blue: var(--theme-accent);
+            --accent-purple: var(--theme-accent);
+            --accent-green: var(--theme-accent);
+            --text-primary: var(--theme-text);
+            --text-secondary: var(--theme-text);
         }
 
         * {
@@ -61,7 +61,7 @@
         .back:hover {
             color: var(--accent-blue);
             border-color: var(--accent-blue);
-            background: #FFFCF6;
+            background: var(--theme-surface);
         }
 
         .archive {
@@ -73,8 +73,8 @@
         .header {
             background: linear-gradient(
                 135deg,
-                #FFFCF6,
-                #FFFCF6
+                var(--theme-surface),
+                var(--theme-surface)
             );
             border: 1px solid var(--border-color);
             border-radius: 16px;
@@ -109,9 +109,9 @@
         }
 
         .tag {
-            background: #FFFCF6;
-            color: #52664B;
-            border: 1px solid #D8D1C2;
+            background: var(--theme-surface);
+            color: var(--theme-accent);
+            border: 1px solid var(--theme-border);
             padding: 4px 12px;
             border-radius: 20px;
             font-size: 12px;
@@ -222,16 +222,16 @@
         }
 
         strong {
-            color: #52664B;
+            color: var(--theme-accent);
         }
 
         .conclusion {
             background: linear-gradient(
                 135deg,
-                #FFFCF6,
-                #FFFCF6
+                var(--theme-surface),
+                var(--theme-surface)
             );
-            border: 1px solid #D8D1C2;
+            border: 1px solid var(--theme-border);
             border-radius: 12px;
             padding: 28px;
         }
@@ -303,6 +303,8 @@
             }
         }
     </style>
+<link rel="stylesheet" href="../theme.css">
+<script src="../theme.js"></script>
 </head>
 
 <body id="top">
