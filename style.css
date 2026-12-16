@@ -50,8 +50,8 @@
             border-radius: 0 6px 6px 0;
         }
         .info-box {
-            background: rgba(57, 197, 187, 0.08);
-            border: 1px solid rgba(57, 197, 187, 0.3);
+            background: rgba(135, 61, 73, 0.08);
+            border: 1px solid rgba(135, 61, 73, 0.3);
             padding: 18px;
             border-radius: 10px;
             margin: 20px 0;
@@ -68,7 +68,7 @@
         }
     
 
-#ids-ips { --lesson-blue:#60a5fa; --lesson-cyan:#5eead4; }
+#ids-ips { --lesson-blue:var(--accent-blue); --lesson-cyan:var(--accent-cyan); }
 #ids-ips .post-content {line-height:1.85}
 #ids-ips .lesson-section {margin:34px 0}
 #ids-ips .lesson-section h2 {font-size:1.3rem;color:var(--accent-blue);border-bottom:1px solid var(--border-color);padding:0 0 12px;margin:0 0 20px}
@@ -96,15 +96,3 @@
 /* Standalone post pages */
 body.standalone-post .page {display:block;animation:none}
 body.standalone-post .container {max-width:1100px;margin:auto}
-
-/* Ivory theme: remove blue glow and use warm accents. */
-body.light-mode { background-image: none; }
-body.light-mode .profile-card { box-shadow: 0 4px 18px rgba(90,70,45,.07); }
-body.light-mode .profile-card:hover, body.light-mode .card:hover { border-color: #B6A38B; }
-body.light-mode .profile-avatar { box-shadow: none; }
-body.light-mode .status-dot { box-shadow: none; }
-body.light-mode .search-input:focus { box-shadow: 0 0 0 3px rgba(121,95,73,.12); }
-body.light-mode .card:hover { box-shadow: 0 6px 18px rgba(90,70,45,.09); }
-body.light-mode .card::before { background: var(--accent-blue); }
-body.light-mode .info-box { background: #F0EBE1; border-color: #D8CDBD; }
-body.light-mode #ids-ips { --lesson-blue: #795F49; --lesson-cyan: #796C58; }
