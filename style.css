@@ -1,27 +1,27 @@
 :root {
-            --bg-primary: #F6F3EA;
-            --bg-secondary: #FFFCF6;
-            --bg-card: rgba(255, 252, 246, 0.85);
-            --border-color: #D8D1C2;
-            --accent-blue: #52664B;
-            --accent-cyan: #873D49;
-            --accent-green: #637A55;
-            --text-primary: #34382F;
-            --text-secondary: #69665D;
-            --input-bg: #F0ECE2;
+            --bg-primary: #292826;
+            --bg-secondary: #383632;
+            --bg-card: rgba(56, 54, 50, 0.85);
+            --border-color: #514B43;
+            --accent-blue: #C9B99A;
+            --accent-cyan: #C58C8C;
+            --accent-green: #A9B398;
+            --text-primary: #E5E0D6;
+            --text-secondary: #B9B0A3;
+            --input-bg: #302E2B;
         }
 
         body.dark-mode {
-            --bg-primary: #222820;
-            --bg-secondary: #2D352B;
-            --bg-card: rgba(45, 53, 43, 0.85);
-            --border-color: #495344;
-            --accent-blue: #B6C7A6;
-            --accent-cyan: #E0A0AA;
-            --accent-green: #A6BC91;
-            --text-primary: #F6F3EA;
-            --text-secondary: #C0C4B8;
-            --input-bg: #1D231C;
+            --bg-primary: #201F1D;
+            --bg-secondary: #2D2B28;
+            --bg-card: rgba(45, 43, 40, 0.85);
+            --border-color: #48433D;
+            --accent-blue: #C9B99A;
+            --accent-cyan: #C58C8C;
+            --accent-green: #A9B398;
+            --text-primary: #E5E0D6;
+            --text-secondary: #B9B0A3;
+            --input-bg: #252320;
         }
 
         * { box-sizing: border-box; }
@@ -29,7 +29,7 @@
         body { 
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
             background-color: var(--bg-primary); 
-            background-image: radial-gradient(circle at 50% 0%, rgba(82, 102, 75, 0.06) 0%, transparent 60%);
+            background-image: radial-gradient(circle at 50% 0%, rgba(201, 185, 154, 0.06) 0%, transparent 60%);
             color: var(--text-primary); 
             padding: 30px 20px; 
             margin: 0; 
@@ -110,11 +110,11 @@
             display: flex; 
             align-items: center; 
             gap: 22px; 
-            box-shadow: 0 8px 24px rgba(65, 55, 40, 0.08);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
             transition: border-color 0.3s;
         }
 
-        .profile-card:hover { border-color: rgba(82, 102, 75, 0.4); }
+        .profile-card:hover { border-color: rgba(201, 185, 154, 0.4); }
         
         .profile-avatar { 
             width: 80px; 
@@ -127,7 +127,7 @@
             justify-content: center; 
             font-size: 36px;
             flex-shrink: 0; 
-            box-shadow: 0 0 16px rgba(82, 102, 75, 0.2);
+            box-shadow: 0 0 16px rgba(201, 185, 154, 0.2);
         }
 
         .profile-info h2 { margin: 0 0 8px 0; color: var(--text-primary); font-size: 19px; font-weight: 700; }
@@ -161,7 +161,7 @@
 
         .search-input:focus {
             border-color: var(--accent-blue);
-            box-shadow: 0 0 10px rgba(82, 102, 75, 0.2);
+            box-shadow: 0 0 10px rgba(201, 185, 154, 0.2);
         }
 
         .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
@@ -188,9 +188,9 @@
         }
 
         .card:hover { 
-            border-color: rgba(82, 102, 75, 0.5); 
+            border-color: rgba(201, 185, 154, 0.5); 
             transform: translateY(-3px); 
-            box-shadow: 0 10px 20px rgba(65, 55, 40, 0.12); 
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12); 
         }
 
         .card:hover::before { opacity: 1; }
@@ -305,8 +305,8 @@
             border-radius: 0 6px 6px 0;
         }
         .info-box {
-            background: rgba(135, 61, 73, 0.08);
-            border: 1px solid rgba(135, 61, 73, 0.3);
+            background: rgba(197, 140, 140, 0.08);
+            border: 1px solid rgba(197, 140, 140, 0.3);
             padding: 18px;
             border-radius: 10px;
             margin: 20px 0;
@@ -351,5 +351,3 @@
 /* Standalone post pages */
 body.standalone-post .page {display:block;animation:none}
 body.standalone-post .container {max-width:1100px;margin:auto}
-0%
-⋮⋮⋮⋮
